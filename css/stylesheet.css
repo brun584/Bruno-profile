@@ -1,0 +1,21 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+}
+
+img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+@media(max-width: 768px){
+    .navbar{
+        background-color: #333;
+    }
+}
